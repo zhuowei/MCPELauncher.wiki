@@ -1,6 +1,6 @@
 BlockLauncher 1.9.4 and above have enhanced texture pack support.
 
-## Extended Descriptions
+### Extended Descriptions
 
 At top level:
 
@@ -17,13 +17,13 @@ pack.mcmeta: holds the description for the texture pack. Format similar to Deskt
 }
 ```
 
-## Texture Atlas editing
+### Texture Atlas editing
 
 Any PNG icons stored in the folder images/items-opaque/ will be added to the items-opaque.png file and the items.meta file when the texture pack is loaded. Any PNG icons in images/terrain-atlas/ will be added to the terrain-atlas and terrain.meta.
 
 The icons must be named in this pattern:
 
-<texture_name>_<index>.png
+[texture_name]_[index].png
 
 For example, to change the texture for the oak log without editing the terrain atlas manually, first, find the name and index of the texture in the [list of textures](http://zhuoweizhang.net/mcpetexturenames/). In this case, the name is log and the index is 0.
 
