@@ -34,3 +34,5 @@ Now, create a texture pack with the desired texture stored as
 You can also add new textures in this way: these textures can then be used in ModPE's `ModPE.setItem` and `Block.defineBlock` methods.
 
 A sample texture pack that overrides the oak trunk texture and adds two new textures can be downloaded here: [atlas_sample.zip](https://drive.google.com/file/d/0B9YZBHL7jnUDSkUtc09SRGkyMzQ/view?usp=sharing)
+
+Note that the atlas editing support will also work with addons - for addons, put the images in `assets/images/terrain-atlas/` or `assets/images/items-opaque/`
