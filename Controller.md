@@ -42,7 +42,7 @@ Please edit this section if you have a different controller that works with Bloc
 If you're using BlockLauncher with one of these controllers, please edit this section with whether they work or not.
 
 ### Sony
-- DualShock controllers would probably require third-party apps to pair them with Android devices.
+- DualShock controllers would probably work, but it's untested.
 
 ## Unsupported controllers:
 
