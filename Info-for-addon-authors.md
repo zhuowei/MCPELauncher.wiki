@@ -4,7 +4,10 @@ BlockLauncher offers support for custom armour textures: here's how it works. (y
 
 ```
 #define BL_ITEMS_EXPANDED_COUNT 4096
+
+extern "C" {
 extern std::array<mce::TexturePtr*, BL_ITEMS_EXPANDED_COUNT> bl_armorRenders;
+}
 
 bl_armorRenders[myCustomArmor->itemId] = new mce::TexturePtr(minecraft->getTextures(), "path/to/texture.png");
 myCustomArmor->renderType = 42;
