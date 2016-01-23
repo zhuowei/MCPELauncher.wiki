@@ -3,33 +3,19 @@
 BlockLauncher offers support for custom armour textures: here's how it works. (yeah I know it's kinda sketchy)
 
 ```
-#define BL_ITEMS_EXPANDED_COUNT 4096
+bool bl_setArmorTexture(int, std::string const&);
+// you should use the above, but if you really need it:
+bool bl_setArmorTexture(int, mce::TexturePtr*);
 
-extern "C" {
-extern std::array<mce::TexturePtr*, BL_ITEMS_EXPANDED_COUNT> bl_armorRenders;
+void init() {
+	Item* orangePeel = new ArmorItem("orangePeel", 3777 - 0x100, *(static_cast<ArmorItem*>(Item::mItems[310])->armorMaterial),
+		42 /* special render type */, (ArmorSlot)0);
+	if (!bl_setArmorTexture(3777, "mob/zombie.png")) {
+		// failed to set armor texture :(
+	}
 }
-
-bl_armorRenders[myCustomArmor->itemId] = new mce::TexturePtr(minecraft->getTextures(), "path/to/texture.png");
-myCustomArmor->renderType = 42;
 ```
 
-If you need a header for TexturePtr:
+For a sample addon that defines an armor item, see https://github.com/zhuowei/MCPELauncher-addons/commit/9bd9bac5d7d1f4abe97f3b28779b30e696d2923a
 
-```
-#pragma once
-#include <string>
-class TextureGroup;
-namespace mce {
-class TexturePtr {
-public:
-	char filler[0x8]; // 0
-	std::string textureName;
-	TexturePtr();
-	TexturePtr(TextureGroup&, std::string const&);
-	TexturePtr(TexturePtr&&);
-	~TexturePtr();
-	TexturePtr& operator=(TexturePtr&&);
-	static TexturePtr NONE;
-};
-}; // namespace mce
-```
+Thanks to @jose-vm for the suggestion.
