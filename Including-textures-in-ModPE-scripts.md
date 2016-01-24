@@ -9,3 +9,20 @@ Download the sample simplified MPEP package: [modpkgtest.modpkg](https://drive.g
 The contents of the sample package:
 images/terrain-atlas/log_0.png: texture overriding the oak tree trunk
 script/main.js: ModPE script (just prints "I'm alive")
+
+
+### Ignored textures
+
+These items can be modified by texture packs only (since scripts have other ways to modify these files that will not cause the script to crash on future versions of MCPE):
+
+* images/terrain.meta
+* images/items.meta
+* items.json
+* images/terrain-atlas.tga
+* images/terrain-atlas_mip0.tga
+* images/terrain-atlas_mip1.tga
+* images/terrain-atlas_mip2.tga
+* images/terrain-atlas_mip3.tga
+* images/items-opaque.png
+
+If you include them in a modpkg, they will be ignored.
