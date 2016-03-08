@@ -1,6 +1,6 @@
-## Armour Textures
+## Armor Textures
 
-BlockLauncher offers support for custom armour textures: here's how it works. (yeah I know it's kinda sketchy)
+BlockLauncher offers support for custom armor textures: here's how it works. (yeah I know it's kinda sketchy)
 
 ```
 bool bl_setArmorTexture(int, std::string const&);
